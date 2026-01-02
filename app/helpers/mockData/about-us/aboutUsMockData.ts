@@ -1,0 +1,5 @@
+export const aboutUsMockData = {
+    title:"We are Central Australia’s leading IT company.",
+    shortDescription:"When your business and RCTP come together to tackle the big or small tasks, the results will be beneficial for your business and well worth the investment.",
+    longDescription:"Red Centre Technology Partners has several divisions of high-performing teams and individual employees who are encouraged to act with an entrepreneurial spirit on behalf of the customers.It is a local private family-owned business with over 13 years experience of working in Central Australia and across remote Northern Territory.The core competitive advantages that span these divisions are highly skilled staff, advanced quality control systems, superior regulatory expertise, and an extensive track record in successfully delivering services to an established long-term customer base."
+}
