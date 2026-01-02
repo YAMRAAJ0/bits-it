@@ -45,17 +45,16 @@ className={`absolute top-0  left-0 w-full h-1/2  bg-black text-white flex flex-c
           <li className="text-2xl font-bold cursor-pointer hover:text-gray-300 hover:scale-105 transition-transform" onMouseEnter={() => setHoveredItem(item)}
           onMouseLeave={() => setHoveredItem(null)}>
             {item}
-            {hoveredItem === item && (
+            {/* {hoveredItem === item && (
                <Cover key={item}>
             <div >
-              {/* Replace with actual hover items content */}
               <ul className="grid grid-cols-2 md:grid-cols-6 gap-4 text-center pb-12">
                 <li className="hover:text-gray-300">Sub-item 1</li>
                 <li className="hover:text-gray-300">Sub-item 2</li>
                 <li className="hover:text-gray-300">Sub-item 3</li>
               </ul>
             </div></Cover>
-          )}
+          )} */}
           </li>
         </Cover>
       ))}
